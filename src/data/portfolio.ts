@@ -8,14 +8,20 @@ export const DATA = {
   githubUsername: "DoganayBalaban",
   mediumUsername: "balabandoganay",
   skills: {
+    "AI / LLM":         ["RAG", "LangChain", "LangGraph", "LlamaIndex", "Agentic AI", "OpenAI API", "Claude API", "Vector DB", "Embeddings", "Prompt Engineering"],
+    Backend:            ["Python", "FastAPI", "Node.js", "NestJS", "PostgreSQL", "Prisma", "Redis", "BullMQ"],
     Frontend:           ["React", "Next.js", "Tailwind CSS"],
-    Backend:            ["Node.js", "Express", "NestJS", "PostgreSQL", "Prisma", "Redis", "BullMQ", "Socket.IO"],
-    "AI / LLM":         ["LangChain", "LlamaIndex", "OpenAI API", "Claude API", "Replicate", "RAG", "Vector DB", "Agentic AI"],
-    Diller:             ["TypeScript", "Python", "JavaScript"],
-    "DevOps & Araçlar": ["Docker", "Railway", "Vercel", "AWS"],
-    "AI Dev Tools":     ["Claude Code", "GitHub Copilot", "Cursor", "OpenAI Codex"],
+    Diller:             ["Python", "TypeScript", "JavaScript"],
+    "DevOps & Araçlar": ["Docker", "AWS", "Vercel", "Railway"],
+    "AI Dev Tools":     ["Claude Code", "Cursor", "GitHub Copilot", "OpenAI Codex"],
   } as Record<string, string[]>,
   experience: [
+    {
+      company: "Türk Telekom",
+      period: "Mayıs 2026 — Devam ediyor",
+      location: "İstanbul",
+      tags: ["Python", "LangChain", "LangGraph", "RAG", "Vector DB", "OpenAI API", "FastAPI", "Docker"],
+    },
     {
       company: "Kafein Teknoloji",
       period: "Haziran 2025 — Eylül 2025",
@@ -24,7 +30,14 @@ export const DATA = {
       github: "https://github.com/kafein-technology/KAI-Flow",
       demo: "https://www.kaiflow.io/tr/",
     },
-  ],
+  ] as {
+    company: string;
+    period: string;
+    location: string;
+    tags: string[];
+    github?: string;
+    demo?: string;
+  }[],
   education: [
     {
       school: "Kırklareli Üniversitesi",
@@ -75,7 +88,7 @@ export const T = {
     navBlog: "Blog",
     navContact: "İletişim",
     /* Hero */
-    bio: "Üretim kalitesinde SaaS platformları, AI destekli uygulamalar ve gerçek zamanlı sistemler geliştiren Full-Stack Software Engineer. Next.js, Node.js, TypeScript ve Python ile full-stack projeler üretiyor; LLM entegrasyonları ve AI destekli araçlar üzerine çalışıyorum.",
+    bio: "Türk Telekom'da AI Engineer olarak LLM tabanlı üretim sistemleri geliştiriyorum. RAG pipeline'ları ve çok adımlı agent mimarileri tasarlıyor; LangChain, LangGraph, vektör veritabanları ve Python ile kurumsal ölçekte çalışıyorum. Yanında Next.js ve TypeScript ile full-stack ürünler üretiyorum.",
     heroCtaProjects: "Projelerimi Gör",
     heroCtaCV: "CV İndir",
     /* Sections */
@@ -88,7 +101,7 @@ export const T = {
     /* Contact */
     contactTitle: "Birlikte bir şeyler",
     contactAccent: "inşa edelim.",
-    contactDesc: "Full-stack ya da backend pozisyonları için görüşmeye hazırım. Bir proje fikriniz ya da teklif varsa duymak isterim.",
+    contactDesc: "AI / LLM Engineer pozisyonları için görüşmeye açığım. RAG, agent sistemleri ya da LLM ürünleri üzerine bir fikriniz veya teklifiniz varsa duymak isterim.",
     /* Misc */
     copied: "✓ Kopyalandı!",
     backToTop: "Yukarı",
@@ -157,6 +170,10 @@ export const T = {
     /* Experience */
     experience: [
       {
+        role: "AI Engineer",
+        desc: "LLM tabanlı kurumsal ürünler geliştiriyorum. Retrieval-Augmented Generation (RAG) pipeline'ları ve çok adımlı agent mimarileri tasarlıyor; LangChain ve LangGraph ile LLM orchestration, vektör veritabanları ve embedding modelleriyle üretim ölçeğinde sistemler kuruyorum.",
+      },
+      {
         role: "Full-Stack Developer Intern",
         desc: "4 kişilik agile ekipte drag-and-drop görsel workflow builder mimarisi kurdum; 255 commit ve 143K+ satır kod katkısı sağladım. Server-Sent Events (SSE) ile gerçek zamanlı workflow takibi, React.memo/lazy loading ile frontend performans optimizasyonu ve Dockerized PostgreSQL backend geliştirdim.",
       },
@@ -179,7 +196,7 @@ export const T = {
     navBlog: "Blog",
     navContact: "Contact",
     /* Hero */
-    bio: "Full-Stack Software Engineer building production-grade SaaS platforms, AI-powered applications, and real-time systems. Working with Next.js, Node.js, TypeScript, and Python; focused on LLM integrations and AI-driven tooling.",
+    bio: "AI Engineer at Türk Telekom building LLM-powered production systems. I design RAG pipelines and multi-step agent architectures with LangChain, LangGraph, vector databases, and Python at enterprise scale — alongside full-stack products with Next.js and TypeScript.",
     heroCtaProjects: "View Projects",
     heroCtaCV: "Download CV",
     /* Sections */
@@ -192,7 +209,7 @@ export const T = {
     /* Contact */
     contactTitle: "Let's build something",
     contactAccent: "together.",
-    contactDesc: "I'm open to full-stack or backend roles. If you have a project idea or an offer, I'd love to hear it.",
+    contactDesc: "I'm open to AI / LLM Engineer roles. If you have an idea or an offer around RAG, agent systems, or LLM products, I'd love to hear it.",
     /* Misc */
     copied: "✓ Copied!",
     backToTop: "Top",
@@ -260,6 +277,10 @@ export const T = {
     ],
     /* Experience */
     experience: [
+      {
+        role: "AI Engineer",
+        desc: "Building LLM-powered enterprise products. I design Retrieval-Augmented Generation (RAG) pipelines and multi-step agent architectures, doing LLM orchestration with LangChain and LangGraph, and shipping production-scale systems backed by vector databases and embedding models.",
+      },
       {
         role: "Full-Stack Developer Intern",
         desc: "Architected a drag-and-drop visual workflow builder in a 4-person agile team, contributing 255 commits and 143K+ lines of code. Built real-time workflow tracking with Server-Sent Events (SSE), optimized frontend performance with React.memo and lazy loading, and developed a Dockerized PostgreSQL backend.",

@@ -7,14 +7,14 @@ import { useLang } from "@/context/LangContext";
 import { useTypewriter } from "@/hooks/useTypewriter";
 
 const TECH_BADGES = [
-  { label: "Next.js",    icon: "nextdotjs",   color: "000000" },
-  { label: "TypeScript", icon: "typescript",  color: "3178C6" },
-  { label: "Node.js",    icon: "nodedotjs",   color: "339933" },
+  { label: "Python",     icon: "python",      color: "3776AB" },
+  { label: "LangChain",  icon: "langchain",   color: "1C3C3C" },
+  { label: "OpenAI",     icon: "openai",      color: "412991" },
+  { label: "FastAPI",    icon: "fastapi",     color: "009688" },
   { label: "PostgreSQL", icon: "postgresql",  color: "4169E1" },
   { label: "Docker",     icon: "docker",      color: "2496ED" },
-  { label: "Python",     icon: "python",      color: "3776AB" },
-  { label: "Redis",      icon: "redis",       color: "FF4438" },
-  { label: "LangChain",  icon: "langchain",   color: "1C3C3C" },
+  { label: "TypeScript", icon: "typescript",  color: "3178C6" },
+  { label: "Next.js",    icon: "nextdotjs",   color: "000000" },
 ];
 
 export default function HeroSection() {
@@ -28,8 +28,8 @@ export default function HeroSection() {
 
   const typed = useTypewriter(
     lang === "tr"
-      ? ["Full Stack Developer", "LLM Entegrasyon Uzmanı", "Backend Engineer", "Next.js Geliştiricisi"]
-      : ["Full Stack Developer", "LLM Integration Engineer", "Backend Engineer", "Next.js Developer"],
+      ? ["AI Engineer", "LLM / RAG Engineer", "Agent Sistemleri Geliştiricisi", "Full-Stack Developer"]
+      : ["AI Engineer", "LLM / RAG Engineer", "Agentic AI Developer", "Full-Stack Developer"],
     70
   );
 
