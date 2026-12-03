@@ -192,12 +192,12 @@ function HeroBtn({
 }
 
 function CVButton() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [hov, setHov] = useState(false);
   return (
     <a
-      href={DATA.cvUrl}
-      download
+      href={DATA.cvUrl[lang]}
+      download={lang === "tr" ? "Doganay_Balaban_CV_TR.pdf" : "Doganay_Balaban_CV_EN.pdf"}
       onMouseEnter={() => setHov(true)}
       onMouseLeave={() => setHov(false)}
       style={{

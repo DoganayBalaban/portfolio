@@ -1,7 +1,7 @@
 export const DATA = {
   name: "Doğanay Balaban",
   photo: "/me.jpg",
-  cvUrl: "/cv.pdf",
+  cvUrl: { tr: "/cv-tr.pdf", en: "/cv.pdf" },
   github: "https://github.com/DoganayBalaban",
   linkedin: "https://www.linkedin.com/in/doganay-balaban/",
   email: "balabandoganay@gmail.com",
@@ -182,7 +182,7 @@ export const T = {
     education: [
       {
         dept: "Yazılım Mühendisliği — B.Sc.",
-        note: "Son sınıf öğrencisi",
+        note: "Mezun — Haziran 2026",
       },
     ],
   },
@@ -290,7 +290,7 @@ export const T = {
     education: [
       {
         dept: "Software Engineering — B.Sc.",
-        note: "Final year student",
+        note: "Graduated — June 2026",
       },
     ],
   },
