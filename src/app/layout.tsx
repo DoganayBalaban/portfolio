@@ -15,17 +15,17 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Doğanay Balaban — Full Stack Developer",
+  title: "Doğanay Balaban — AI Engineer",
   description:
-    "Üretim kalitesinde SaaS platformları, AI destekli uygulamalar ve gerçek zamanlı sistemler geliştiren Full-Stack Software Engineer.",
+    "Türk Telekom'da RAG pipeline'ları, AI agent'lar ve MCP entegrasyonlarıyla üretim seviyesinde LLM uygulamaları geliştiren AI Engineer.",
   keywords:
-    "full stack developer, next.js, typescript, node.js, react, ai, llm, backend",
+    "ai engineer, llm, rag, ai agents, mcp, langgraph, python, fastapi, next.js, typescript",
   authors: [{ name: "Doğanay Balaban" }],
   creator: "Doğanay Balaban",
   openGraph: {
-    title: "Doğanay Balaban — Full Stack Developer",
+    title: "Doğanay Balaban — AI Engineer",
     description:
-      "Full-Stack Software Engineer. Next.js, Node.js, TypeScript, AI/LLM.",
+      "AI Engineer at Türk Telekom. LLM, RAG, AI agents, MCP, Python, FastAPI.",
     url: "https://doganaybalaban.com",
     siteName: "Doğanay Balaban Portfolio",
     locale: "tr_TR",
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Doğanay Balaban — Full Stack Developer",
-    description: "Full-Stack Software Engineer. Next.js, Node.js, TypeScript, AI/LLM.",
+    title: "Doğanay Balaban — AI Engineer",
+    description: "AI Engineer at Türk Telekom. LLM, RAG, AI agents, MCP, Python, FastAPI.",
     creator: "@doganaybalaban",
   },
   robots: { index: true, follow: true },
