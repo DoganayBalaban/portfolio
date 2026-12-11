@@ -13,7 +13,7 @@ export default function SkillsSection() {
       style={{ padding: "100px 40px", maxWidth: "calc(var(--max) + 80px)", margin: "0 auto" }}
     >
       <Reveal>
-        <SectionLabel num="03">{t.secSkills}</SectionLabel>
+        <SectionLabel num="02">{t.secSkills}</SectionLabel>
         <div
           style={{
             display: "grid",

@@ -16,7 +16,7 @@ export default function ExperienceSection() {
       }}
     >
       <Reveal>
-        <SectionLabel num="04">{t.secExp}</SectionLabel>
+        <SectionLabel num="03">{t.secExp}</SectionLabel>
         <div style={{ position: "relative", paddingLeft: "24px" }}>
           <div
             style={{

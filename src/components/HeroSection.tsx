@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import { DATA } from "@/data/portfolio";
 import { useLang } from "@/context/LangContext";
 import { useTypewriter } from "@/hooks/useTypewriter";
@@ -45,105 +44,73 @@ export default function HeroSection() {
         margin: "0 auto",
       }}
     >
-      <div style={{ display: "flex", alignItems: "center", gap: "80px", width: "100%", flexWrap: "wrap" }}>
-        {/* Text side */}
-        <div style={{ flex: "1 1 360px", minWidth: 0 }}>
-          <h1
-            style={{
-              opacity: mounted ? 1 : 0,
-              transform: mounted ? "translateY(0)" : "translateY(20px)",
-              transition: "all 0.6s ease 0.1s",
-              fontSize: "clamp(36px, 6vw, 68px)",
-              fontWeight: 600,
-              lineHeight: 1.07,
-              letterSpacing: "-0.04em",
-              marginBottom: "14px",
-              color: "var(--fg)",
-            }}
-          >
-            {DATA.name}
-          </h1>
+      <div style={{ width: "100%" }}>
+        <h1
+          style={{
+            opacity: mounted ? 1 : 0,
+            transform: mounted ? "translateY(0)" : "translateY(20px)",
+            transition: "all 0.6s ease 0.1s",
+            fontSize: "clamp(36px, 6vw, 68px)",
+            fontWeight: 600,
+            lineHeight: 1.07,
+            letterSpacing: "-0.04em",
+            marginBottom: "14px",
+            color: "var(--fg)",
+          }}
+        >
+          {DATA.name}
+        </h1>
 
-          <div
-            style={{
-              opacity: mounted ? 1 : 0,
-              transition: "opacity 0.6s ease 0.3s",
-              fontFamily: "var(--font-dm-mono), monospace",
-              fontSize: "15px",
-              color: "var(--accent)",
-              marginBottom: "24px",
-              display: "flex",
-              alignItems: "center",
-              gap: "3px",
-              height: "24px",
-            }}
-          >
-            <span>{typed}</span>
-            <span style={{ animation: "blink 1s infinite" }}>|</span>
-          </div>
-
-          <p
-            style={{
-              opacity: mounted ? 1 : 0,
-              transform: mounted ? "translateY(0)" : "translateY(12px)",
-              transition: "all 0.6s ease 0.4s",
-              maxWidth: "460px",
-              color: "var(--fg2)",
-              fontSize: "15px",
-              lineHeight: 1.75,
-              marginBottom: "40px",
-            }}
-          >
-            {t.bio}
-          </p>
-
-          <div
-            style={{
-              opacity: mounted ? 1 : 0,
-              transition: "opacity 0.6s ease 0.55s",
-              display: "flex",
-              gap: "10px",
-              flexWrap: "wrap",
-            }}
-          >
-            <HeroBtn href="#projects" primary>{t.heroCtaProjects}</HeroBtn>
-            <CVButton />
-            <HeroBtn href={DATA.github} external>GitHub</HeroBtn>
-            <HeroBtn href={DATA.linkedin} external>LinkedIn</HeroBtn>
-          </div>
-
-          <div style={{ opacity: mounted ? 1 : 0, transition: "opacity 0.6s ease 0.7s" }}>
-            <TechBadges />
-          </div>
+        <div
+          style={{
+            opacity: mounted ? 1 : 0,
+            transition: "opacity 0.6s ease 0.3s",
+            fontFamily: "var(--font-dm-mono), monospace",
+            fontSize: "15px",
+            color: "var(--accent)",
+            marginBottom: "24px",
+            display: "flex",
+            alignItems: "center",
+            gap: "3px",
+            height: "24px",
+          }}
+        >
+          <span>{typed}</span>
+          <span style={{ animation: "blink 1s infinite" }}>|</span>
         </div>
 
-        {/* Photo */}
-        <div style={{ opacity: mounted ? 1 : 0, transition: "opacity 0.7s ease 0.3s", flexShrink: 0 }}>
-          <div
-            style={{
-              width: "260px",
-              height: "320px",
-              borderRadius: "20px",
-              overflow: "hidden",
-              border: "1px solid var(--border2)",
-              boxShadow: "0 24px 64px rgba(26,25,22,0.10)",
-            }}
-          >
-            <Image
-              src={DATA.photo}
-              alt="Doğanay Balaban"
-              width={260}
-              height={320}
-              priority
-              style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                objectPosition: "center top",
-                display: "block",
-              }}
-            />
-          </div>
+        <p
+          style={{
+            opacity: mounted ? 1 : 0,
+            transform: mounted ? "translateY(0)" : "translateY(12px)",
+            transition: "all 0.6s ease 0.4s",
+            maxWidth: "640px",
+            color: "var(--fg2)",
+            fontSize: "17px",
+            lineHeight: 1.75,
+            marginBottom: "40px",
+          }}
+        >
+          {t.bio}
+        </p>
+
+        <div
+          style={{
+            opacity: mounted ? 1 : 0,
+            transition: "opacity 0.6s ease 0.55s",
+            display: "flex",
+            gap: "10px",
+            flexWrap: "wrap",
+          }}
+        >
+          <HeroBtn href="#projects" primary>{t.heroCtaProjects}</HeroBtn>
+          <CVButton />
+          <HeroBtn href={DATA.github} external>GitHub</HeroBtn>
+          <HeroBtn href={DATA.linkedin} external>LinkedIn</HeroBtn>
+        </div>
+
+        <div style={{ opacity: mounted ? 1 : 0, transition: "opacity 0.6s ease 0.7s" }}>
+          <TechBadges />
         </div>
       </div>
     </section>
