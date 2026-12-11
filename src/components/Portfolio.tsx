@@ -11,7 +11,6 @@ import Navigation from "./Navigation";
 import HeroSection from "./HeroSection";
 import GitHubActivity from "./GitHubActivity";
 import ProjectsSection from "./ProjectsSection";
-import OpenSourceSection from "./OpenSourceSection";
 import SkillsSection from "./SkillsSection";
 import ExperienceSection from "./ExperienceSection";
 import EducationSection from "./EducationSection";
@@ -53,7 +52,6 @@ export default function Portfolio() {
       <HeroSection />
       <GitHubActivity />
       <ProjectsSection />
-      <OpenSourceSection />
       <SkillsSection />
       <ExperienceSection />
       <EducationSection />

@@ -49,7 +49,7 @@ export default function BlogSection() {
       style={{ padding: "100px 40px", maxWidth: "calc(var(--max) + 80px)", margin: "0 auto" }}
     >
       <Reveal>
-        <SectionLabel num="06">{t.secBlog}</SectionLabel>
+        <SectionLabel num="05">{t.secBlog}</SectionLabel>
 
         {loading && (
           <div style={{ color: "var(--fg3)", fontFamily: "var(--font-dm-mono), monospace", fontSize: "13px", textAlign: "center", padding: "40px" }}>

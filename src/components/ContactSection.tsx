@@ -26,7 +26,7 @@ export default function ContactSection() {
       }}
     >
       <Reveal>
-        <SectionLabel num="07">{t.secContact}</SectionLabel>
+        <SectionLabel num="06">{t.secContact}</SectionLabel>
 
         <div
           style={{

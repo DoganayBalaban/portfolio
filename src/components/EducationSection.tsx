@@ -12,7 +12,7 @@ export default function EducationSection() {
       style={{ padding: "100px 40px", maxWidth: "calc(var(--max) + 80px)", margin: "0 auto" }}
     >
       <Reveal>
-        <SectionLabel num="05">{t.secEdu}</SectionLabel>
+        <SectionLabel num="04">{t.secEdu}</SectionLabel>
         {DATA.education.map((edu, i) => (
           <div
             key={i}
